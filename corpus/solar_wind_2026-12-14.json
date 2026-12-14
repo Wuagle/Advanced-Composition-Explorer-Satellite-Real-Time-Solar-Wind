@@ -54,5 +54,54 @@
     "dens": 3.499155,
     "speed": 436.93427,
     "temperature": 258044.13
+  },
+  {
+    "time_tag": "2026-12-14T17:00:00",
+    "dsflag": 0,
+    "dens": 3.4012799,
+    "speed": 410.51117,
+    "temperature": 121233.18
+  },
+  {
+    "time_tag": "2026-12-14T16:00:00",
+    "dsflag": 0,
+    "dens": 4.1626916,
+    "speed": 420.63159,
+    "temperature": 141737.89
+  },
+  {
+    "time_tag": "2026-12-14T14:00:00",
+    "dsflag": 1,
+    "dens": 3.9114397,
+    "speed": 395.32462,
+    "temperature": 128576.71
+  },
+  {
+    "time_tag": "2026-12-14T13:00:00",
+    "dsflag": 0,
+    "dens": 4.2064614,
+    "speed": 404.7634,
+    "temperature": 146809.3
+  },
+  {
+    "time_tag": "2026-12-14T12:00:00",
+    "dsflag": 1,
+    "dens": 3.01405,
+    "speed": 404.85626,
+    "temperature": 140163.53
+  },
+  {
+    "time_tag": "2026-12-14T11:00:00",
+    "dsflag": 0,
+    "dens": 3.935663,
+    "speed": 421.55664,
+    "temperature": 174657.16
+  },
+  {
+    "time_tag": "2026-12-14T10:00:00",
+    "dsflag": 3,
+    "dens": null,
+    "speed": null,
+    "temperature": null
   }
 ]
