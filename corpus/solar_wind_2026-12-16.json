@@ -47,5 +47,89 @@
     "dens": 2.7944813,
     "speed": 417.15771,
     "temperature": 122130.23
+  },
+  {
+    "time_tag": "2026-12-16T23:00:00",
+    "dsflag": 0,
+    "dens": 4.2140326,
+    "speed": 397.53867,
+    "temperature": 65026.16
+  },
+  {
+    "time_tag": "2026-12-16T22:00:00",
+    "dsflag": 0,
+    "dens": 3.0843444,
+    "speed": 395.01413,
+    "temperature": 74947.57
+  },
+  {
+    "time_tag": "2026-12-16T20:00:00",
+    "dsflag": 0,
+    "dens": 2.2984397,
+    "speed": 379.57843,
+    "temperature": 82470.852
+  },
+  {
+    "time_tag": "2026-12-16T19:00:00",
+    "dsflag": 0,
+    "dens": 3.4535151,
+    "speed": 385.10532,
+    "temperature": 113805.05
+  },
+  {
+    "time_tag": "2026-12-16T18:00:00",
+    "dsflag": 0,
+    "dens": 2.9885819,
+    "speed": 375.40863,
+    "temperature": 94666.828
+  },
+  {
+    "time_tag": "2026-12-16T14:00:00",
+    "dsflag": 0,
+    "dens": 2.959583,
+    "speed": 392.66177,
+    "temperature": 118330.55
+  },
+  {
+    "time_tag": "2026-12-16T13:00:00",
+    "dsflag": 0,
+    "dens": 3.5615647,
+    "speed": 385.18951,
+    "temperature": 71294.695
+  },
+  {
+    "time_tag": "2026-12-16T12:00:00",
+    "dsflag": 0,
+    "dens": 3.6645901,
+    "speed": 386.29373,
+    "temperature": 83689.844
+  },
+  {
+    "time_tag": "2026-12-16T11:00:00",
+    "dsflag": 0,
+    "dens": 2.5559559,
+    "speed": 381.88782,
+    "temperature": 83083.789
+  },
+  {
+    "time_tag": "2026-12-16T10:00:00",
+    "dsflag": 1,
+    "dens": 3.2777655,
+    "speed": 393.806,
+    "temperature": 67216.242
+  },
+  {
+    "time_tag": "2026-12-16T09:00:00",
+    "dsflag": 0,
+    "dens": 1.5896708,
+    "speed": 420.30872,
+    "temperature": 84348.953
+  },
+  {
+    "time_tag": "2026-12-16T08:00:00",
+    "dsflag": 0,
+    "dens": 3.0010066,
+    "speed": 424.94754,
+    "temperature": 93466.078
   }
 ]
