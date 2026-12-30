@@ -54,5 +54,12 @@
     "dens": 3.2107275,
     "speed": 628.95306,
     "temperature": 257432.77
+  },
+  {
+    "time_tag": "2026-12-30T09:00:00",
+    "dsflag": 3,
+    "dens": null,
+    "speed": null,
+    "temperature": null
   }
 ]
